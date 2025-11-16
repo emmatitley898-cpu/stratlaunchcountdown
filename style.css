@@ -1,0 +1,60 @@
+
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.title {
+    margin-top: 40px;
+    font-size: 48px;
+    color: #008837;
+}
+
+.year {
+    font-size: 80px;
+    font-weight: bold;
+    color: #008837;
+    margin-bottom: 20px;
+}
+
+.gears {
+    position: relative;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.gear {
+    width: 45%;
+    opacity: 0.18;
+    position: absolute;
+    top: 0;
+}
+
+.gear-left {
+    left: 0;
+}
+
+.gear-right {
+    right: 0;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    font-size: 32px;
+    margin-top: 200px;
+}
+
+.countdown span {
+    font-size: 48px;
+    color: #008837;
+    font-weight: bold;
+}
+
+.logo img {
+    margin-top: 60px;
+    width: 200px;
+}
